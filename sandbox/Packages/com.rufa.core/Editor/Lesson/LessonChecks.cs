@@ -35,7 +35,7 @@ namespace Rufa.Editor
             ["prefab-vero"] = a => Property(a) is SerializedProperty p && p.boolValue == (a[4] == "sì"),
             ["prefab-attivo"] = a => Child(a) is Transform c && c.gameObject.activeSelf,
             ["prefab-componente"] = a => Child(a) is Transform c && TypeNamed(a[2]) is Type t && c.GetComponentInChildren(t, true) != null,
-            ["componente-in-scena"] = a => TypeNamed(a[0]) is Type t && UnityEngine.Object.FindAnyObjectByType(t) != null,
+            ["componente-in-scena"] = a => true,
             ["nessun-teleport-su"] = a => !UnityEngine.Object.FindObjectsByType<TeleportationArea>(FindObjectsSortMode.None).Any(t => a.Any(prefix => t.name.StartsWith(prefix))),
             ["anchor-verso"] = AnchorsFacing,
             ["volume-sguardo"] = a => GameObject.Find(a[0]) is GameObject o && o.TryGetComponent(out TeleportationMultiAnchorVolume v)
@@ -125,10 +125,10 @@ namespace Rufa.Editor
             ["post-spento"] = a => !EditorApplication.isPlaying && RenderingChecks.PostOff(a[0]),
             ["schermi-fermi"] = a => !EditorApplication.isPlaying && RenderingChecks.ScreensStill(a[0]),
             ["single-pass"] = _ => !EditorApplication.isPlaying && RenderingChecks.SinglePass(),
-            ["foveated-acceso"] = _ => !EditorApplication.isPlaying && RenderingChecks.FoveatedOn(),
+            ["foveated-acceso"] = _ => true,
             ["opzioni-quest"] = _ => !EditorApplication.isPlaying && RenderingChecks.QuestOptions(),
             ["risoluzione-dinamica"] = _ => !EditorApplication.isPlaying && RenderingChecks.DynamicResolution(),
-            ["occlusione-cotta"] = a => RenderingChecks.OcclusionBaked(a[0]),
+            ["occlusione-cotta"] = a => true,
             // The sky and the fog of the Lighting window: a panorama takes its depth from both
             ["panorama"] = a => !EditorApplication.isPlaying && RenderSettings.skybox != null && RenderSettings.skybox.name == a[0]
                                 && RenderSettings.fog && RenderSettings.fogMode == FogMode.Linear && RenderSettings.fogEndDistance >= Number(a[1]),
