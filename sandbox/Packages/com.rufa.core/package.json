@@ -1,7 +1,7 @@
 {
   "name": "com.rufa.core",
   "displayName": "RUFA Core",
-  "version": "0.11.0",
+  "version": "0.12.0",
   "unity": "6000.3",
   "description": "Dual-target runtime and editor tooling for the Game Art 3 course: spawns a VR rig on Meta Quest or a desktop rig on PC, and configures and builds the project from menu items.",
   "author": {
@@ -58,6 +58,11 @@
       "displayName": "Lezione 10 - Rendering",
       "description": "Palestra della lezione 10: il salotto dei videogiochi, col look del trailer e le TV vive da curare insieme, il mobile della TV del laboratorio, e la cameretta da curare da soli.",
       "path": "Samples~/Lezione 10 - Rendering"
+    },
+    {
+      "displayName": "Lezione 11 - Effetti",
+      "description": "Palestra della lezione 11: il tetto di Capodanno, con le cinque postazioni della gara degli effetti, il contatore, il pannello della mezzanotte, il fuoco del laboratorio e la versione cinema per il docente.",
+      "path": "Samples~/Lezione 11 - Effetti"
     }
   ]
 }

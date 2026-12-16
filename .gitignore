@@ -19,6 +19,9 @@
 *.blend1
 *.blend1.meta
 
+# Blender's fluid cache (lesson 11), written next to the .blend by Bake All: tens of MB of simulation
+cache_fluid_*/
+
 # MemoryCaptures can get excessive in size.
 # They also could contain extremely sensitive data
 /[Mm]emoryCaptures/

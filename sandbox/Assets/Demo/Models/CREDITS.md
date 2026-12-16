@@ -109,7 +109,6 @@ In `Faro/`, decimated in Blender to a few thousand triangles each; all keep thei
 | bench_vice_01 | [Bench Vice 01](https://polyhaven.com/a/bench_vice_01), Yann Kervran, Antanas Kep | CC0 |
 | worn_metal_rack | [Worn Metal Rack](https://polyhaven.com/a/worn_metal_rack), Luca B | CC0 |
 | wooden_ladder | [Wooden Ladder](https://polyhaven.com/a/wooden_ladder), Miroslav Turura | CC0 |
-| propane_tank | [Propane Tank](https://polyhaven.com/a/propane_tank), Slinc | CC0 |
 | metal_jerrycan | [Metal Jerrycan](https://polyhaven.com/a/metal_jerrycan), Sean Buckley | CC0 |
 | oil_tin | [Oil Tin](https://polyhaven.com/a/oil_tin), Niklas | CC0 |
 | small_oil_can_01 | [Small Oil Can 01](https://polyhaven.com/a/small_oil_can_01), Raven van de Werken | CC0 |
@@ -127,7 +126,6 @@ In `Faro/`, decimated in Blender to a few thousand triangles each; all keep thei
 | ratchet_wrench | [Ratchet Wrench](https://polyhaven.com/a/ratchet_wrench), John Hutcheson | CC0 |
 | flathead_screwdriver | [Flathead Screwdriver](https://polyhaven.com/a/flathead_screwdriver), Dylan Detwiller | CC0 |
 | industrial_wall_lamp | [Industrial Wall Lamp](https://polyhaven.com/a/industrial_wall_lamp), Kuutti Siitonen | CC0 |
-| wooden_lantern_01 | [Wooden Lantern 01](https://polyhaven.com/a/wooden_lantern_01), James Ray Cock | CC0 |
 | life_jacket | [Life Jacket](https://polyhaven.com/a/life_jacket), PierreB3D | CC0 |
 | desk_lamp_arm_01 | [Desk Lamp Arm 01](https://polyhaven.com/a/desk_lamp_arm_01), Yann Kervran, Kuutti Siitonen | CC0 |
 | small_wooden_table_01 | [Small Wooden Table 01](https://polyhaven.com/a/small_wooden_table_01), Ulan Cabanilla | CC0 |
@@ -190,3 +188,16 @@ In `Salotto/`, decimated in Blender to at most 6,000 triangles each; all keep th
 | WoodenTable_01 | [Wooden Table 01](https://polyhaven.com/a/WoodenTable_01), Ethan Place | CC0 |
 | SchoolChair_01 | [School Chair 01](https://polyhaven.com/a/SchoolChair_01), Ethan Place | CC0 |
 | vintage_radio_transceiver | [Vintage Radio Transceiver](https://polyhaven.com/a/vintage_radio_transceiver), Mateusz Sadek | CC0 |
+
+## The roof (lesson 11)
+
+In `Tetto/`, decimated in Blender to at most 4,000 triangles each; all keep their real-world size. Of the two air conditioners Poly Haven puts side by side, the roof keeps the clean one. The vent is put together from two pieces of the air duct kit, the square-to-round converter and a straight duct, standing upright: 1.3 m tall, open at the top. The propane tank and the lanterns on the parapet are the lighthouse's, in `Faro/`.
+
+| Model | Source and author | Licence |
+|---|---|---|
+| barrel_stove | [Barrel Stove](https://polyhaven.com/a/barrel_stove), MP | CC0 |
+| Barrel_01 | [Barrel_01](https://polyhaven.com/a/Barrel_01), Jorge Camacho | CC0 |
+| Barrel_02 | [Barrel 02](https://polyhaven.com/a/Barrel_02), Jorge Camacho | CC0 |
+| exterior_aircon_unit | [Exterior Aircon Unit](https://polyhaven.com/a/exterior_aircon_unit), Monsta3D | CC0 |
+| modular_airduct_circular_01 | [Modular Airduct Circular 01](https://polyhaven.com/a/modular_airduct_circular_01), Riley Queen | CC0 |
+| folding_wooden_stool | [Folding Wooden Stool](https://polyhaven.com/a/folding_wooden_stool), Ulan Cabanilla | CC0 |

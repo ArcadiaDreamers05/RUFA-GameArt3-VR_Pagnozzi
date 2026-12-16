@@ -44,7 +44,7 @@ Da riga di comando (esempio Windows, dalla cartella `sandbox/`):
   - 8: Lighting: preset mobile / bake / cancella, Light Probe Group a griglia (selezione), Reflection Probe (selezione);
   - 9: Texture: audit (selezione), Texture: preset mobile 2048 / 1024 (selezione);
   - 10: URP: preset Quest (asset selezionato), OpenXR: single pass e foveated rendering;
-  - 11: Particle System: preset mobile (selezione);
+  - 11: Effetti: il conto (scena aperta), Flipbook: unisci i fotogrammi (cartella selezionata);
   - 12: Audio: rendi spaziali (selezione), Reverb zone (selezione).
 
 ## Struttura
@@ -66,7 +66,7 @@ Da riga di comando (esempio Windows, dalla cartella `sandbox/`):
 - `materiali/08-lighting.md` — illuminazione baked
 - `materiali/09-texture.md` — texture e memoria
 - `materiali/10-rendering.md` — rendering avanzato per Quest
-- `materiali/11-vfx.md` — visual effects
+- `materiali/11-effetti.md` — effetti visivi e particelle
 - `materiali/12-audio-comfort.md` e `materiali/12-checklist-comfort.md` — audio, haptics, comfort
 - `materiali/13-build-e-beta.md` — build pipeline e beta
 - `materiali/14-scheda-playtest.md` — playtest

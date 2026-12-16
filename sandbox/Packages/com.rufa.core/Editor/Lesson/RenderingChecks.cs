@@ -21,8 +21,9 @@ namespace Rufa.Editor
         /// <summary>The quality level the headset draws with (Project Settings ▸ Quality, the default for Android).</summary>
         public const string HeadsetQuality = "Mobile";
 
-        public static UniversalRenderPipelineAsset HeadsetAsset() =>
-            QualitySettings.GetRenderPipelineAssetAt(Array.IndexOf(QualitySettings.names, HeadsetQuality)) as UniversalRenderPipelineAsset;
+        /// <summary>The URP asset of the headset's quality level; none if the project has no level with that name.</summary>
+        public static UniversalRenderPipelineAsset HeadsetAsset(string level = HeadsetQuality) =>
+            Array.IndexOf(QualitySettings.names, level) is int index && index >= 0 ? QualitySettings.GetRenderPipelineAssetAt(index) as UniversalRenderPipelineAsset : null;
 
         /// <summary>MSAA 4x, render scale 1, no HDR, no Depth Texture and no Opaque Texture: what Meta asks of a Quest app.</summary>
         public static bool HeadsetAssetRight() => HeadsetAsset() is UniversalRenderPipelineAsset a && a.msaaSampleCount == 4
